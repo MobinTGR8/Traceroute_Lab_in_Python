@@ -1,0 +1,15 @@
+# Traceroute Lab with GUI - Requirements
+# Python 3.6 or higher required
+
+# GUI Framework (built-in with Python)
+# tkinter
+
+# Network operations (built-in with Python)
+# socket, subprocess, threading
+
+# Optional: For enhanced functionality
+# No additional packages required for basic version
+
+# For advanced features (uncomment if needed):
+# matplotlib>=3.5.0
+# requests>=2.28.0
